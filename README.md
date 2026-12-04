@@ -1,4 +1,7 @@
-Ettus Research USRP FPGA HDL Source
+
+
+Ettus Research USRP FPGA HDL SThis project is archived and no longer maintained ource
+
 ===================================
 
 Welcome to the USRP FPGA HDL source code tree! This repository contains
